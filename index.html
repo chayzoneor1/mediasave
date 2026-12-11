@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MediaSave — нарезки и скачивание для компьютера</title>
+<style>
+:root{--bg:#07070d;--t:#f4f4fb;--m:#a3a3bd;--g:rgba(255,255,255,.07);--b:rgba(255,255,255,.16);--a:#8b5cf6;--a2:#22d3ee}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.5 -apple-system,"SF Pro Display",Inter,"Segoe UI",system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.55;z-index:-1;animation:f 18s ease-in-out infinite alternate}
+.b1{width:48vmax;height:48vmax;background:var(--a);top:-18vmax;left:-12vmax}
+.b2{width:40vmax;height:40vmax;background:var(--a2);bottom:-16vmax;right:-10vmax;animation-delay:-6s}
+@keyframes f{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.glass{background:var(--g);border:1px solid var(--b);border-radius:28px;backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 20px 60px rgba(0,0,0,.45)}
+nav{position:sticky;top:12px;margin:12px auto 0;max-width:960px;width:calc(100% - 24px);padding:12px 20px;display:flex;justify-content:space-between;align-items:center;border-radius:999px;z-index:5}
+nav b{letter-spacing:.3px}
+nav a{color:var(--m);text-decoration:none;margin-left:18px;font-size:14px;transition:color .2s}
+nav a:hover{color:var(--t)}
+main{max-width:960px;margin:0 auto;padding:0 18px 80px}
+.hero{text-align:center;padding:84px 0 56px}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.05;letter-spacing:-1.5px;font-weight:700}
+h1 span{background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--m);max-width:560px;margin:18px auto 30px;font-size:18px}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--a),#6366f1);box-shadow:0 10px 36px rgba(139,92,246,.5),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn.g{background:var(--g);border:1px solid var(--b);box-shadow:none;margin-left:10px}
+.note{color:var(--m);font-size:13px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
+.card{padding:26px;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-4px)}
+.card h3{margin-bottom:6px;font-size:18px}.card p{color:var(--m);font-size:15px}
+h2{font-size:30px;letter-spacing:-.5px;margin:64px 0 6px;text-align:center}
+.price{font-size:44px;font-weight:700}.price small{font-size:16px;color:var(--m);font-weight:400}
+ul{list-style:none;padding:0;margin:14px 0 0;color:var(--m);font-size:15px}
+li{padding:5px 0 5px 22px;position:relative}li:before{content:"";position:absolute;left:0;top:13px;width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--a2))}
+.pro{border-color:rgba(139,92,246,.6)}
+footer{text-align:center;color:var(--m);font-size:13px;padding:30px 0}
+footer a{color:var(--m)}
+.r{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}.r.v{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}}
+</style></head><body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<nav class="glass"><b>MediaSave</b><div><a href="#f">Возможности</a><a href="#p">Тарифы</a><a href="#d">Скачать</a></div></nav>
+<main>
+<section class="hero r"><h1>Нарезки со стримов<br><span>в пару кликов</span></h1>
+<p class="sub">Вставь ссылку — получи готовые вертикальные клипы с анимациями, субтитрами и отправкой в Telegram.</p>
+<a class="btn" id="d" href="#">Скачать для Windows</a><a class="btn g" href="#p">Тарифы</a>
+<p class="note">Версия 1.0 · Windows 10/11 · бесплатно 15 нарезок в день</p></section>
+<h2 id="f" class="r">Всё в одном приложении</h2>
+<div class="grid">
+<div class="glass card r"><h3>Быстрые нарезки</h3><p>Любая ссылка: прямой эфир или запись. Шаблон настроил один раз — дальше только ссылка.</p></div>
+<div class="glass card r"><h3>Залипалки и анимации</h3><p>Короткие зацикленные ролики без звука, лёгкие для компьютера.</p></div>
+<div class="glass card r"><h3>Субтитры</h3><p>Популярные шрифты и стили для надписей на видео.</p></div>
+<div class="glass card r"><h3>Поиск стримеров</h3><p>Находи стримера и смотри его профиль прямо в приложении.</p></div>
+<div class="glass card r"><h3>Отправка в один клик</h3><p>Готовое видео сразу в Telegram, а также в TikTok и YouTube.</p></div>
+<div class="glass card r"><h3>Авто-нарезки</h3><p>Случайные анимации по шаблону — каждый клип получается разным.</p></div></div>
+<h2 id="p" class="r">Тарифы</h2>
+<div class="grid">
+<div class="glass card r"><h3>Бесплатно</h3><div class="price">0 ₽</div><ul><li>15 нарезок в день</li><li>Основные функции</li></ul></div>
+<div class="glass card pro r"><h3>Pro</h3><div class="price">150 ₽<small> / месяц</small></div><ul><li>Все функции без ограничений</li><li>Оплата картой или СБП</li><li>Тариф на 3 месяца — выгоднее</li></ul><p style="margin-top:18px"><a class="btn" href="#">Оформить Pro</a></p></div></div>
+</main>
+<footer>© MediaSave · <a href="/terms">Соглашение</a> · <a href="/privacy">Политика</a></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("v")),{threshold:.15});
+document.querySelectorAll(".r").forEach(el=>io.observe(el));
+</script></body></html>
