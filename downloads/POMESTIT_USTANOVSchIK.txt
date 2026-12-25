@@ -1,0 +1,3 @@
+Сайт раздаёт установщик по адресу downloads/MediaSave-Setup.exe.
+Соберите Windows NSIS-установщик файлом 1_PROGRAMMA/build.bat и скопируйте готовый MediaSave-Setup.exe в эту папку перед публикацией сайта.
+В исходном ZIP установщика нет; в данной среде Windows-сборка не была выполнена.
