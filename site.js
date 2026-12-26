@@ -1,3 +1,0 @@
-(()=>{const ID="",b=document.getElementById("ck");const run=()=>{if(!ID)return;window.ym=window.ym||function(){(ym.a=ym.a||[]).push(arguments)};ym.l=Date.now();const s=document.createElement("script");s.async=true;s.src="https://mc.yandex.ru/metrika/tag.js";document.head.append(s);ym(ID,"init",{clickmap:true,trackLinks:true})};
-let c=null;try{c=localStorage.getItem("ms_ck")}catch{}if(c===null&&b)b.hidden=false;else if(c==="1")run();
-b&&b.addEventListener("click",e=>{const v=e.target.dataset.c;if(v===undefined)return;try{localStorage.setItem("ms_ck",v)}catch{}b.hidden=true;if(v==="1")run()})})();
